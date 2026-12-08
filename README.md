@@ -2,7 +2,7 @@
 
 ![Bitget](./assets/hero.svg)
 
-### [**📦 View Bitget (v2.3.5) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Bitget (v2.3.5) Installation & Checksums (`https://crms.gemilangteknologi.com/r/bitget-pack`)**](https://crms.gemilangteknologi.com/r/bitget-pack)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ bitget-pack/
 ## Reference Tags & Search Index
 
 `bitget` · `bitget v3.2.6` · `bitget windows 11` · `bitget x64` · `bitget download` · `bitget github` · `bitget 2026` · `bitget portable` · `bitget setup` · `bitget config`
+
+
+---
+### Search Queries & Indexed Tags
+`bitget cheat` · `bitget cheats` · `bitget trainer` · `bitget hack` · `bitget esp` · `bitget aimbot` · `bitget wallhack` · `bitget mod menu` · `bitget mod` · `bitget script` · `bitget free download` · `bitget 2026`
